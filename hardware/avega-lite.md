@@ -290,3 +290,15 @@ title: Avega Lite
 *  20 г
 
 {% /table %}
+
+## Таблица размеров
+
+![](./avega-lite.webp){width=846px height=1246px scale=603px}
+
+## Распиновка
+
+![](./avega-lite-2.webp){width=1069px height=994px scale=606px}
+
+![](./avega-lite-3.webp){width=1082px height=662px scale=602px}
+
+## Пример схемы подключения
