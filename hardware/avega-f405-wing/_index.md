@@ -357,7 +357,7 @@ INGAvega F405 WING - компактный полётный контроллер 
 
 ## Таблица размеров
 
-![](./avega-f405-wing.webp){width=753px height=1222px}
+![](./avega-f405-wing.webp){width=753px height=1222px scale=543px}
 
 ## Распиновка
 
