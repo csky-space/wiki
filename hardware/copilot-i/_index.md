@@ -26,7 +26,9 @@ order: 10
 
 *  **Характеристика**
 
-*  **Значение**
+*  {% colwidth=[531] %}
+
+   **Значение**
 
 ---
 
@@ -36,87 +38,117 @@ order: 10
 
    Процессор
 
-*  Allwinner H618
+*  {% colwidth=[531] %}
+
+   Allwinner H618
 
 ---
 
-*  4 ядра Cortex‑A53
+*  {% colwidth=[531] %}
+
+   4 ядра Cortex‑A53
 
 ---
 
-*  до 1,5 ГГц
+*  {% colwidth=[531] %}
+
+   до 1,5 ГГц
 
 ---
 
 *  ОЗУ
 
-*  LPDDR4/LPDDR4X, 4 ГБ
+*  {% colwidth=[531] %}
+
+   LPDDR4/LPDDR4X, 4 ГБ
 
 ---
 
 *  Встроенная память (eMMC)
 
-*  8 ГБ
+*  {% colwidth=[531] %}
+
+   8 ГБ
 
 ---
 
 *  Поддержка загрузки образа
 
-*  с SD‑карты
+*  {% colwidth=[531] %}
+
+   с SD‑карты
 
 ---
 
 *  Напряжение питания
 
-*  4,8–5,2 В
+*  {% colwidth=[531] %}
+
+   4,8–5,2 В
 
 ---
 
 *  Входы для аналоговых камер
 
-*  2 шт.
+*  {% colwidth=[531] %}
+
+   2 шт.
 
 ---
 
 *  Интерфейсы UART
 
-*  2 шт.
+*  {% colwidth=[531] %}
+
+   2 шт.
 
 ---
 
 *  Интерфейсы USB
 
-*  2 шт.
+*  {% colwidth=[531] %}
+
+   2 шт.
 
 ---
 
 *  Интерфейс Ethernet
 
-*  1 шт.
+*  {% colwidth=[531] %}
+
+   1 шт.
 
 ---
 
 *  Поддерживаемые ОС
 
-*  Armbian, Ubuntu
+*  {% colwidth=[531] %}
+
+   Armbian, Ubuntu
 
 ---
 
 *  Форм‑фактор и крепление
 
-*  30,5 × 30,5 мм
+*  {% colwidth=[531] %}
+
+   30,5 × 30,5 мм
 
 ---
 
 *  Масса
 
-*  11,5 гр.
+*  {% colwidth=[531] %}
+
+   11,5 гр.
 
 ---
 
 *  Рабочая температура
 
-*  От -40 до +50 °C
+*  {% colwidth=[531] %}
+
+   От -40 до +50 °C
 
 {% /table %}
 
@@ -145,11 +177,11 @@ order: 10
 
 ## Распиновка
 
-![](./copilot-i-9.webp){width=1072px height=997px scale=439px}
+![](./copilot-i-9.webp){width=1072px height=997px scale=500px}
 
-![](./copilot-i-7.webp){width=910px height=976px scale=440px}
+![](./copilot-i-7.webp){width=910px height=976px scale=504px}
 
-![](./copilot-i-8.webp){width=1011px height=772px scale=439px}
+![](./copilot-i-8.webp){width=1011px height=772px scale=505px}
 
 ## Пример схемы подключения
 

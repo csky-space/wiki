@@ -355,7 +355,7 @@ Avega Pixhawk 6X подходит для решения широкого спе�
 
 
 
-![](./_index.webp){width=726px height=1031px scale=514px}
+![](./_index.webp){width=726px height=1031px scale=564px}
 
 ## Распиновка
 
