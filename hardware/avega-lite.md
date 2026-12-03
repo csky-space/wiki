@@ -329,6 +329,8 @@ title: Avega Lite
 
 ![](./avega-lite-2.webp){width=1069px height=994px scale=606px}
 
+![](./avega-lite-9.webp){width=998px height=970px scale=606px}
+
 ![](./avega-lite-3.webp){width=1082px height=662px scale=602px}
 
 ## Пример схемы подключения
