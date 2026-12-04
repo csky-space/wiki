@@ -171,10 +171,12 @@ GaN PMU -- это модуль мониторинга и управления п
 
 ## Таблица размеров
 
+
+
 ## Распиновка
 
 ![](./gan-pmu-5.webp){width=485px height=844px scale=419px}
 
 ## Пример схемы подключения
 
-![](./gan-pmu-6.webp){width=2053px height=1330px}
+![](./gan-pmu-7.webp){width=2052px height=1331px}
