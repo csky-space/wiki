@@ -1,4 +1,4 @@
 ---
 order: 6
-external: Avega F405 WING
+external: Avega F405 W
 ---
