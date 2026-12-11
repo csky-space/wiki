@@ -371,4 +371,4 @@ INGAvega F405 WING - компактный полётный контроллер 
 
 ## Пример схемы подключения
 
-![](./avega-f405-wing-6.webp){width=2769px height=3930px scale=780px}
+![](./avega-f405-wing-6.webp){width=2769px height=3931px scale=839px}
