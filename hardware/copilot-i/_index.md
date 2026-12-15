@@ -173,7 +173,7 @@ order: 10
 
 ## Таблица размеров
 
-![](./copilot-i-4.webp){width=832px height=1134px}
+![](./copilot-i.webp){width=984px height=1240px scale=524px}
 
 ## Распиновка
 
