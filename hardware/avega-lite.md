@@ -323,7 +323,7 @@ title: Avega Lite
 
 ## Таблица размеров
 
-![](./avega-lite.webp){width=846px height=1246px scale=603px}
+![](./avega-lite-2.webp){width=984px height=1240px scale=620px}
 
 ## Распиновка
 
