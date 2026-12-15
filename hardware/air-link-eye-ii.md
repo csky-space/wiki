@@ -197,19 +197,15 @@ Air-Link EYE II - это система передачи видеопотока,
 
 *  {% colwidth=[232] %}
 
-   -  GSM850: 4 (33dBm)
-
-   -  EGSM900: 4 (33dBm)
-
-   -  DCS1800: 1 (30dBm)
-
-   -  PCS1900: 1 (30dBm)
+   - GSM850: 4 (33dBm)
+   - EGSM900: 4 (33dBm)
+   - DCS1800: 1 (30dBm)
+   - PCS1900: 1 (30dBm)
 
 ---
 
 *  {% colwidth=[273] %}
 
-   
 
 *  {% colwidth=[277] %}
 
@@ -217,19 +213,15 @@ Air-Link EYE II - это система передачи видеопотока,
 
 *  {% colwidth=[232] %}
 
-   -  GSM850: E2 (27dBm)
-
-   -  EGSM900: E2 (27dBm)
-
-   -  DCS1800: E1 (26dBm)
-
-   -  PCS1900: E1 (26dBm)
+   - GSM850: E2 (27dBm)
+   - EGSM900: E2 (27dBm)
+   - DCS1800: E1 (26dBm)
+   - PCS1900: E1 (26dBm)
 
 ---
 
 *  {% colwidth=[273] %}
 
-   
 
 *  {% colwidth=[277] %}
 
@@ -243,7 +235,6 @@ Air-Link EYE II - это система передачи видеопотока,
 
 *  {% colwidth=[273] %}
 
-   
 
 *  {% colwidth=[277] %}
 
@@ -261,15 +252,12 @@ Air-Link EYE II - это система передачи видеопотока,
 
 *  {% colwidth=[277] %}
 
-   -  Основная GSM/UMTS/LTE
-
-   -  Разнесенная UMTS/LTE
-
-   -  Антенна GNSS
+   - Основная GSM/UMTS/LTE
+   - Разнесенная UMTS/LTE
+   - Антенна GNSS
 
 *  {% colwidth=[232] %}
 
-   
 
 ---
 
@@ -292,3 +280,7 @@ Air-Link EYE II - это система передачи видеопотока,
    80 г
 
 {% /table %}
+
+## Таблица размеров
+
+![](./air-link-eye-ii.webp){width=1381px height=751px}
