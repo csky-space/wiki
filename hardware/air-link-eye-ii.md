@@ -75,17 +75,17 @@ Air-Link EYE II - это система передачи видеопотока,
 
 *  {% colwidth=[273] %}
 
-   Формат SD-карт
+   Разъем UART
 
 *  {% colspan=2 colwidth=[277,232] %}
 
-   microSD
+   2 шт
 
 ---
 
 *  {% colwidth=[273] %}
 
-   Разъемы PWR, ETH, SERIAL, SIM
+   Разъемы PWR, ETH, UART, SIM
 
 *  {% colspan=2 colwidth=[277,232] %}
 
@@ -283,4 +283,12 @@ Air-Link EYE II - это система передачи видеопотока,
 
 ## Таблица размеров
 
-![](./air-link-eye-ii.webp){width=1381px height=751px}
+![](./air-link-eye-ii.webp){width=1381px height=751px scale=601px}
+
+## Распиновка
+
+![](./air-link-eye-ii-3.webp){width=900px height=1018px scale=602px}
+
+![](./air-link-eye-ii-4.webp){width=1271px height=1001px scale=600px}
+
+## Пример схемы подключения
