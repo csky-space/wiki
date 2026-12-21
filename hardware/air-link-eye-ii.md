@@ -293,4 +293,4 @@ Air-Link EYE II - это система передачи видеопотока,
 
 ## Пример схемы подключения
 
-![](./air-link-eye-ii-8.webp){width=3732px height=3591px}
+![](./air-link-eye-ii-9.webp){width=3732px height=3681px}
